@@ -1,0 +1,25 @@
+{
+  "name": "backend-one-shot",
+  "version": "1.0.0",
+  "description": "this is beginning of learing backend from zero  link:  https://www.youtube.com/watch?v=0IciwnJ6PJI&list=PLbtI3_MArDOkvOzFU7r2MYeA_Ejw38ZCa",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nitin-web-dev/backend-in-one-shot.git"
+  },
+  "keywords": [],
+  "author": "Nitin Singh",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Nitin-web-dev/backend-in-one-shot/issues"
+  },
+  "homepage": "https://github.com/Nitin-web-dev/backend-in-one-shot#readme",
+  "dependencies": {
+    "express": "^5.2.1",
+    "nodemon": "^3.1.14"
+  }
+}
