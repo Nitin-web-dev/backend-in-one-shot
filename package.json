@@ -20,6 +20,7 @@
   "homepage": "https://github.com/Nitin-web-dev/backend-in-one-shot#readme",
   "dependencies": {
     "express": "^5.2.1",
-    "mongoose": "^9.7.4"
+    "mongoose": "^9.7.4",
+    "nodemon": "^3.1.14"
   }
 }

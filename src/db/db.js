@@ -5,7 +5,7 @@ async function connectDB(){
 
         await mongoose.connect('mongodb://localhost:27017/halley');
 
-        console.log("connected to db1;")
+        console.log("connected to db")
     }catch(e){
         console.log(e);
     }
