@@ -18,12 +18,22 @@ app.get("/notes", (req,res) => {
 
 // create notes api
 app.post("/notes", (req,res) => {
-    console.log(req.body)
+    // console.log(req.body)
     notes.push(req.body);
     res.status(201).json({message : "note created successfully"});
 
 });
 
+// patch jab data already exist hai or usi me kuch chis change krni ho 
+app.patch("/notes/:id", (req,res) => {
+    const index = req.params.id;
+    const description = req.body.description;
+
+    notes[index].description = description;
+    res.status(201).json({
+        message : "updated successfully"
+    })
+})
 // delete notes api /notes/:index
 app.delete("/notes/:id", (req,res) => {
     const index = req.params.id
